@@ -1,0 +1,32 @@
+package cn.mcmod.sakura.data;
+
+import cn.mcmod.sakura.SakuraMod;
+import cn.mcmod.sakura.level.WorldGenerationRegistry;
+import cn.mcmod.sakura.level.tree.SakuraTreeFeatures;
+import net.minecraft.core.*;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.neoforged.neoforge.common.data.DatapackBuiltinEntriesProvider;
+import net.neoforged.neoforge.common.world.BiomeModifier;
+import net.minecraft.core.registries.BuiltInRegistries;
+import java.util.Set;
+import java.util.concurrent.CompletableFuture;
+import net.neoforged.neoforge.registries.NeoForgeRegistries;
+import net.minecraft.core.HolderLookup;
+
+public class SakuraFeatureProvider extends DatapackBuiltinEntriesProvider {
+
+    public static final ResourceKey<BiomeModifier> ADD_FEATURES = ResourceKey.create(// The registry this key is for
+    NeoForgeRegistries.Keys.BIOME_MODIFIERS, Identifier.fromNamespaceAndPath(SakuraMod.MODID, "add_features"));
+
+    public SakuraFeatureProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> registries) {
+        super(packOutput, registries, new RegistrySetBuilder().add(Registries.CONFIGURED_FEATURE, bootstrap -> {
+            SakuraTreeFeatures.ENTRY.forEach(e -> bootstrap.register(e.getA(), e.getB()));
+            bootstrap.register(WorldGenerationRegistry.FEATURE_PATCH_BAMBOOSHOOT_KEY, WorldGenerationRegistry.FEATURE_PATCH_BAMBOOSHOOT);
+        }).add(Registries.PLACED_FEATURE, bootstrap -> {
+            bootstrap.register(WorldGenerationRegistry.PATCH_BAMBOOSHOOT_KEY, WorldGenerationRegistry.PATCH_BAMBOOSHOOT);
+        }), Set.of(SakuraMod.MODID));
+    }
+}

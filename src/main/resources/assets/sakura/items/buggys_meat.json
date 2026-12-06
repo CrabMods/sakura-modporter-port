@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:buggys_meat",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/buggys_meat"
+        }
+    }
+}

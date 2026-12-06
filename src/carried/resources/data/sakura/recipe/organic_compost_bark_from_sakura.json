@@ -1,0 +1,24 @@
+{
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "farmersdelight"
+        }
+    ],
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "minecraft:dirt",
+        "#c:straw",
+        "#c:straw",
+        "minecraft:bone_meal",
+        "minecraft:bone_meal",
+        "farmersdelight:tree_bark",
+        "farmersdelight:tree_bark",
+        "farmersdelight:tree_bark",
+        "farmersdelight:tree_bark"
+    ],
+    "result": {
+        "id": "farmersdelight:organic_compost"
+    }
+}

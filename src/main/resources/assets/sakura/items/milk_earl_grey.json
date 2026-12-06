@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:milk_earl_grey",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/milk_earl_grey"
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 10,
+  "fluid": {
+    "amount": 500,
+    "fluid": "sakura:doburoku"
+  },
+  "ingredients": [],
+  "recipeTime": 1000,
+  "result_fluid": {
+    "amount": 100,
+    "id": "sakura:sake"
+  },
+  "results": []
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#minecraft:saplings",
+    "#c:dyes/pink"
+  ],
+  "result": {
+    "id": "sakura:sakura_sapling"
+  }
+}

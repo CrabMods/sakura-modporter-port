@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:imogaranawa_piece",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/imogaranawa_piece"
+        }
+    }
+}

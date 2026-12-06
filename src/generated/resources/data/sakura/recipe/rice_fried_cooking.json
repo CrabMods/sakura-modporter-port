@@ -1,0 +1,27 @@
+{
+  "type": "sakura:cooking",
+  "experience": 0,
+  "fluid": {
+    "amount": 125,
+    "tag": "c:food_oil"
+  },
+  "ingredients": [
+    {
+      "tag": "sakura:rice/rice"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "tag": "c:vegetables"
+    },
+    {
+      "tag": "c:salt"
+    }
+  ],
+  "recipeTime": 200,
+  "result": {
+    "count": 1,
+    "id": "sakura:rice_fried"
+  }
+}

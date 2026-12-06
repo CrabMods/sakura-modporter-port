@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:fish_bake_salt",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/fish_bake_salt"
+        }
+    }
+}

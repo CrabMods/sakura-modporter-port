@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:glass_tequila",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/glass_tequila"
+        }
+    }
+}

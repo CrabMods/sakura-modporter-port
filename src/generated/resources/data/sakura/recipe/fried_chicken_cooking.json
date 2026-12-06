@@ -1,0 +1,29 @@
+{
+  "type": "sakura:cooking",
+  "experience": 0,
+  "fluid": {
+    "amount": 125,
+    "tag": "c:food_oil"
+  },
+  "ingredients": [
+    {
+      "tag": "c:raw_chicken"
+    },
+    [
+      {
+        "item": "sakura:breadcrumbs"
+      },
+      {
+        "tag": "c:flour"
+      }
+    ],
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "recipeTime": 200,
+  "result": {
+    "count": 2,
+    "id": "sakura:fried_chicken"
+  }
+}

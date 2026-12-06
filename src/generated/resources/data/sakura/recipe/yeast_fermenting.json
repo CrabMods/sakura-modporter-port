@@ -1,0 +1,23 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 200,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "tag": "c:mushrooms/brownmushroom"
+    },
+    {
+      "tag": "c:sugar/sugar"
+    }
+  ],
+  "recipeTime": 400,
+  "results": [
+    {
+      "count": 4,
+      "id": "sakura:yeast"
+    }
+  ]
+}

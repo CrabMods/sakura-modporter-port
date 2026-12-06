@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:sakura_hammer",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/sakura_hammer"
+        }
+    }
+}

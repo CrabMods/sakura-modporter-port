@@ -1,0 +1,10 @@
+{
+  "model": {
+    "type": "sakura:modporter_legacy_registered_item",
+    "item": "sakura:tatami_slab_sunburnt",
+    "model": {
+      "type": "minecraft:model",
+      "model": "sakura:item/tatami_slab_sunburnt"
+    }
+  }
+}

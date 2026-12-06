@@ -1,0 +1,16 @@
+{
+  "type": "sakura:stone_mortar",
+  "experience": 0,
+  "ingredients": [
+    {
+      "tag": "c:grain/buckwheat"
+    }
+  ],
+  "recipeTime": 200,
+  "results": [
+    {
+      "count": 1,
+      "id": "sakura:flour_buckwheat"
+    }
+  ]
+}

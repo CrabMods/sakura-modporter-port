@@ -1,0 +1,24 @@
+{
+  "type": "sakura:cooking",
+  "experience": 0,
+  "fluid": {
+    "amount": 125,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "tag": "sakura:rice/rice"
+    },
+    {
+      "tag": "c:raw_chicken"
+    },
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "recipeTime": 200,
+  "result": {
+    "count": 1,
+    "id": "sakura:rice_oyako"
+  }
+}

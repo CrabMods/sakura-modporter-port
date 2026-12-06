@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:rice_natto_egg",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/rice_natto_egg"
+        }
+    }
+}

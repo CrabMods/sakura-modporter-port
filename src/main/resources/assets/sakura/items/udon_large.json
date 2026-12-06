@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:udon_large",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/udon_large"
+        }
+    }
+}

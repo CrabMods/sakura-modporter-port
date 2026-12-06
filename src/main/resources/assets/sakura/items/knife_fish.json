@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:knife_fish",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/knife_fish"
+        }
+    }
+}

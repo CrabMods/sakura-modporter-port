@@ -1,0 +1,26 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 100,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "tag": "c:yeast"
+    },
+    {
+      "tag": "c:sugar/sugar"
+    },
+    {
+      "tag": "c:sugar/sugar"
+    }
+  ],
+  "recipeTime": 200,
+  "results": [
+    {
+      "count": 4,
+      "id": "sakura:yeast"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "sakura:rice_cooked",
+    "minecraft:dried_kelp",
+    "sakura:bamboo_shoot"
+  ],
+  "result": {
+    "id": "sakura:onigiri_bamboo"
+  }
+}

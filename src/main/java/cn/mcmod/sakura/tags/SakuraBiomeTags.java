@@ -1,0 +1,12 @@
+package cn.mcmod.sakura.tags;
+
+import cn.mcmod.sakura.SakuraMod;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.level.biome.Biome;
+
+public class SakuraBiomeTags {
+
+    public static final TagKey<Biome> CAN_SPAWN_BAMBOO = TagKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath(SakuraMod.MODID, "can_spawn_bamboo"));
+}

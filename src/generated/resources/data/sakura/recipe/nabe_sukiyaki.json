@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "sakura:cooking_pot",
+    "#c:soysauce",
+    "sakura:mirin",
+    "#c:raw_beef",
+    "#c:crops/carrot",
+    "#c:mushrooms",
+    "#c:vegetables",
+    "#c:vegetables"
+  ],
+  "result": {
+    "id": "sakura:nabe_sukiyaki"
+  }
+}

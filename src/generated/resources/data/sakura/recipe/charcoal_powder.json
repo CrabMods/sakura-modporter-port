@@ -1,0 +1,29 @@
+{
+  "type": "sakura:stone_mortar",
+  "experience": 0,
+  "ingredients": [
+    [
+      {
+        "item": "minecraft:charcoal"
+      },
+      {
+        "item": "sakura:bamboo_charcoal"
+      }
+    ],
+    [
+      {
+        "item": "minecraft:charcoal"
+      },
+      {
+        "item": "sakura:bamboo_charcoal"
+      }
+    ]
+  ],
+  "recipeTime": 200,
+  "results": [
+    {
+      "count": 1,
+      "id": "sakura:charcoal_powder"
+    }
+  ]
+}

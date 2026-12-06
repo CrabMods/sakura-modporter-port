@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:tempura_batter",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/tempura_batter"
+        }
+    }
+}

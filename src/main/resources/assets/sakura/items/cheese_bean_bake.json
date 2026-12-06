@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:cheese_bean_bake",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/cheese_bean_bake"
+        }
+    }
+}

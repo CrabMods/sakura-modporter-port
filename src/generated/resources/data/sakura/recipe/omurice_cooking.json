@@ -1,0 +1,38 @@
+{
+  "type": "sakura:cooking",
+  "experience": 0,
+  "fluid": {
+    "amount": 125,
+    "tag": "c:food_oil"
+  },
+  "ingredients": [
+    {
+      "tag": "sakura:rice/rice"
+    },
+    [
+      {
+        "tag": "c:raw_chicken"
+      },
+      {
+        "tag": "c:raw_pork"
+      },
+      {
+        "tag": "c:raw_beef"
+      },
+      {
+        "tag": "c:raw_mutton"
+      },
+      {
+        "tag": "c:fishes"
+      }
+    ],
+    {
+      "tag": "c:tomatosauce"
+    }
+  ],
+  "recipeTime": 200,
+  "result": {
+    "count": 1,
+    "id": "sakura:omurice"
+  }
+}

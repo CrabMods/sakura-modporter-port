@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:curry_powder",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/curry_powder"
+        }
+    }
+}

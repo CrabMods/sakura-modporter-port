@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:peppercorn_green",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/peppercorn_green"
+        }
+    }
+}

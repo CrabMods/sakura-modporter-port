@@ -1,0 +1,39 @@
+
+license="MIT License"
+[[mods]]
+modId="sakura"
+version="${mod_version}"
+displayName="Sakura Mod" 
+displayURL="https://www.curseforge.com/minecraft/mc-mods/sakura" 
+logoFile="logo.png"
+credits="MCMOD Modding Group, MMF-Group"
+authors="Syameimaru Zheng, Bagu_chan"
+description='''
+A mod that mix Bamboo, WA and MapleTree.
+
+This mod is full of Japanese style, Teishoku, sushi, and lots of foods.
+New battle styles with your katana and kodachi, Cooking with campfire and cooking pot.
+New illager with his katana spawn in Bamboo forest and maple forest!
+New dress: Kimono, yukata and Haori.
+'''
+[[dependencies.sakura]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.126,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.sakura]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.1.2]"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.sakura]]
+    modId="mysterious_mountain_lib"
+    type="required"
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mixins]]
+    config = "sakura.modporter.mixins.json"

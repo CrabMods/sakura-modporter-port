@@ -1,0 +1,21 @@
+{
+  "type": "sakura:cooking",
+  "experience": 0,
+  "fluid": {
+    "amount": 500,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "tag": "c:raw_fishes"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "recipeTime": 200,
+  "result": {
+    "count": 1,
+    "id": "sakura:dashi"
+  }
+}

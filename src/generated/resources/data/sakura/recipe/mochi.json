@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "sakura:rice_cooked",
+    "sakura:rice_cooked",
+    "sakura:rice_cooked",
+    "sakura:rice_cooked"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sakura:mochi"
+  }
+}

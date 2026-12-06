@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:brown_rice_tea",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/brown_rice_tea"
+        }
+    }
+}

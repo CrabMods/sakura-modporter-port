@@ -1,0 +1,10 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:mashed_potato",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/mashed_potato"
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:seeds/rapeseed",
+    "#c:seeds/rapeseed",
+    "#c:seeds/rapeseed",
+    "#c:seeds/rapeseed",
+    "#c:seeds/rapeseed",
+    "#c:seeds/rapeseed",
+    "#c:seeds/rapeseed",
+    "#c:seeds/rapeseed",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "sakura:food_oil_bucket"
+  }
+}

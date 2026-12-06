@@ -1,0 +1,65 @@
+name: Candidate build (26.1.2)
+
+on:
+  push:
+    branches: ["26.*"]
+  pull_request:
+    branches: ["26.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository provenance, validation receipt, and hygiene
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+
+          root = Path(".")
+          provenance = json.loads((root / "MODPORTER-PROVENANCE.json").read_text(encoding="utf-8"))
+          assert provenance["generator"]["version"] == "0.5.0"
+          assert provenance["migration"]["to"] == "neoforge@26.1.2"
+          validation = json.loads((root / "VALIDATION.json").read_text(encoding="utf-8"))
+          assert validation["passed"] is True
+          assert validation["target"] == "neoforge@26.1.2"
+
+          gw = root / "gradlew"
+          assert os.access(gw, os.X_OK), "gradlew must be executable"
+          assert b"\r\n" not in gw.read_bytes(), "gradlew must use LF line endings"
+
+          leak_re = re.compile(r"(?:[CDS]:[/\\]|modporter-tmp|modporter_smoke_world|real-mod-benchmark)")
+          for path in root.rglob("*"):
+              if ".git" in path.parts or ".github" in path.parts or not path.is_file():
+                  continue
+              if path.suffix in {".java", ".kt", ".gradle", ".kts", ".toml", ".json", ".properties", ".md"}:
+                  text = path.read_text(encoding="utf-8", errors="replace")
+                  m = leak_re.search(text)
+                  assert m is None, f"Forbidden local string {m.group(0)!r} in {path}"
+          print("hygiene_and_receipts=passed")
+          PY
+      - name: Check optional local MMLib 26.1.2 port Maven
+        id: mmlib
+        run: |
+          if [ -d ".modporter/ports-maven/org/crabmods/ports/mmlib-modporter-port" ] || [ -n "${ORG_GRADLE_PROJECT_modporterPortMaven:-}" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "Note: upstream 0999312/MMLib lacks a root license file so no third-party MMLib binary/source is redistributed here. Supply a locally ported MMLib via .modporter/ports-maven or -PmodporterPortMaven=<dir> to run ./gradlew assemble."
+          fi
+      - uses: actions/setup-java@v4
+        if: steps.mmlib.outputs.available == 'true'
+        with:
+          distribution: temurin
+          java-version: "25"
+      - uses: gradle/actions/setup-gradle@v4
+        if: steps.mmlib.outputs.available == 'true'
+      - name: Build 26.1.2 candidate (when local MMLib Maven is supplied)
+        if: steps.mmlib.outputs.available == 'true'
+        run: ./gradlew assemble --no-daemon --console=plain

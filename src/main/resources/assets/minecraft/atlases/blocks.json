@@ -1,0 +1,12 @@
+{
+    "sources": [
+        {
+            "type": "minecraft:single",
+            "resource": "sakura:item/fish_bake_salt",
+            "sprite": "sakura:block/modporter_legacy_atlas/sakura/item/fish_bake_salt"
+        },
+        {
+            "type": "sakura:modporter_cutout_copies"
+        }
+    ]
+}

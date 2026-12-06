@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:slices/raw_fishes",
+    "#c:slices/raw_fishes",
+    "#c:soysauce"
+  ],
+  "result": {
+    "id": "sakura:sashimi"
+  }
+}

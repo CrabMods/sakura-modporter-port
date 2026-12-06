@@ -1,0 +1,20 @@
+{
+  "type": "sakura:stone_mortar",
+  "experience": 0,
+  "ingredients": [
+    {
+      "tag": "c:gravels"
+    }
+  ],
+  "recipeTime": 200,
+  "results": [
+    {
+      "count": 1,
+      "id": "minecraft:sand"
+    },
+    {
+      "count": 1,
+      "id": "minecraft:flint"
+    }
+  ]
+}

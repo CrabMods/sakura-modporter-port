@@ -1,0 +1,23 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 500,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "item": "sakura:rice_cooked"
+    },
+    {
+      "tag": "c:salt"
+    }
+  ],
+  "recipeTime": 800,
+  "results": [
+    {
+      "count": 2,
+      "id": "sakura:kouji"
+    }
+  ]
+}

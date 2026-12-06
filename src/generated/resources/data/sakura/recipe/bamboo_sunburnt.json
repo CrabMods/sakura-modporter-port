@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sakura",
+  "ingredients": [
+    "sakura:bamboo_block_sunburnt"
+  ],
+  "result": {
+    "count": 9,
+    "id": "sakura:bamboo_sunburnt"
+  }
+}

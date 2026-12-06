@@ -1,0 +1,15 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 1000,
+    "fluid": "sakura:beer"
+  },
+  "ingredients": [],
+  "recipeTime": 400,
+  "result_fluid": {
+    "amount": 500,
+    "id": "sakura:whiskey"
+  },
+  "results": []
+}

@@ -1,0 +1,23 @@
+{
+  "type": "sakura:stone_mortar",
+  "experience": 0,
+  "ingredients": [
+    {
+      "tag": "sakura:rice/brown"
+    },
+    {
+      "tag": "sakura:rice/brown"
+    }
+  ],
+  "recipeTime": 200,
+  "results": [
+    {
+      "count": 1,
+      "id": "sakura:rice"
+    },
+    {
+      "count": 1,
+      "id": "sakura:nuka"
+    }
+  ]
+}

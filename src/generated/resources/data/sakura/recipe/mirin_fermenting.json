@@ -1,0 +1,30 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 500,
+    "tag": "sakura:brewers_alcohol"
+  },
+  "ingredients": [
+    {
+      "item": "sakura:rice_cooked"
+    },
+    {
+      "tag": "c:kouji"
+    },
+    {
+      "tag": "c:sugar"
+    }
+  ],
+  "recipeTime": 800,
+  "results": [
+    {
+      "count": 8,
+      "id": "sakura:mirin"
+    },
+    {
+      "count": 1,
+      "id": "sakura:mirin_kasu"
+    }
+  ]
+}

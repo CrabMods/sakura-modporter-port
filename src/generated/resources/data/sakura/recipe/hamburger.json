@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "sakura:bun",
+    "sakura:burger",
+    "#c:tomatosauce"
+  ],
+  "result": {
+    "id": "sakura:hamburger"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 1000,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "tag": "c:crops/soybean"
+    },
+    {
+      "tag": "c:crops/soybean"
+    },
+    {
+      "tag": "c:kouji"
+    }
+  ],
+  "recipeTime": 800,
+  "results": [
+    {
+      "count": 4,
+      "id": "sakura:miso"
+    },
+    {
+      "count": 4,
+      "id": "sakura:soysauce"
+    }
+  ]
+}

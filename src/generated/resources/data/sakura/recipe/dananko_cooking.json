@@ -1,0 +1,21 @@
+{
+  "type": "sakura:cooking",
+  "experience": 0,
+  "fluid": {
+    "amount": 125,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "item": "sakura:dango"
+    },
+    {
+      "item": "sakura:red_bean_paste"
+    }
+  ],
+  "recipeTime": 200,
+  "result": {
+    "count": 1,
+    "id": "sakura:dananko"
+  }
+}

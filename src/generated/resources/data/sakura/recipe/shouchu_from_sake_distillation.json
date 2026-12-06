@@ -1,0 +1,15 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 1000,
+    "fluid": "sakura:sake"
+  },
+  "ingredients": [],
+  "recipeTime": 400,
+  "result_fluid": {
+    "amount": 500,
+    "id": "sakura:shouchu"
+  },
+  "results": []
+}

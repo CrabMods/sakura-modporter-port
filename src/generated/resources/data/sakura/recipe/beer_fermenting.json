@@ -1,0 +1,25 @@
+{
+  "type": "sakura:fermenting",
+  "experience": 0,
+  "fluid": {
+    "amount": 200,
+    "tag": "c:water/water"
+  },
+  "ingredients": [
+    {
+      "tag": "c:grain"
+    },
+    {
+      "tag": "c:grain"
+    },
+    {
+      "tag": "c:yeast"
+    }
+  ],
+  "recipeTime": 400,
+  "result_fluid": {
+    "amount": 200,
+    "id": "sakura:beer"
+  },
+  "results": []
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "sakura:mochi",
+    "sakura:sakuraleaves"
+  ],
+  "result": {
+    "id": "sakura:mochi_sakura"
+  }
+}

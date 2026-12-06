@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "sakura",
+  "ingredients": [
+    "sakura:bamboo_charcoal_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "sakura:bamboo_charcoal"
+  }
+}

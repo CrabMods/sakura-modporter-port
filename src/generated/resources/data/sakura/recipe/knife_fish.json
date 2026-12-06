@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "#c:ingots/iron",
+    "L": "#c:lumber"
+  },
+  "pattern": [
+    "  I",
+    " I ",
+    "L  "
+  ],
+  "result": {
+    "id": "sakura:knife_fish"
+  }
+}

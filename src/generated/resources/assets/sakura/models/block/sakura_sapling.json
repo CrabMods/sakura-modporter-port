@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "sakura:modporter_cutout_materials/26/sakura/block/sakura_sapling"
+  }
+}

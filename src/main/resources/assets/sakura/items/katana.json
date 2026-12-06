@@ -1,0 +1,28 @@
+{
+    "model": {
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:katana",
+        "model": {
+            "type": "sakura:modporter_legacy_overrides",
+            "fallback": {
+                "type": "minecraft:model",
+                "model": "sakura:item/katana"
+            },
+            "overrides": [
+                {
+                    "predicates": [
+                        {
+                            "property": "sakura:modporter_legacy_property",
+                            "id": "minecraft:blocking",
+                            "threshold": 1
+                        }
+                    ],
+                    "model": {
+                        "type": "minecraft:model",
+                        "model": "sakura:item/katana_blocking"
+                    }
+                }
+            ]
+        }
+    }
+}

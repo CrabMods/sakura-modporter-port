@@ -1,0 +1,524 @@
+{
+    "schemaVersion": 2,
+    "generator": {
+        "name": "ModPorter",
+        "version": "0.5.0",
+        "repository": "https://github.com/CrabMods/modporter",
+        "license": "Apache-2.0",
+        "jarFile": "modporter-0.5.0-all.jar",
+        "jarSha256": "0e032289249f1246c31a2c723b74ed24b136bf23559c771280d79bbade16ea94",
+        "distribution": "development"
+    },
+    "candidate": {
+        "modId": "sakura",
+        "version": "1.0.10-1.20.1",
+        "kind": "generated port of a NeoForge 1.21.1 source project without a ModPorter input record"
+    },
+    "inputPort": null,
+    "migration": {
+        "from": "neoforge@1.21.1",
+        "to": "neoforge@26.1.2",
+        "targetLoaderVersion": "26.1.2.126",
+        "rulePack": "neoforge1211-neoforge2612",
+        "validation": "separate exact-artifact strict receipts",
+        "sourceSdkInventorySha256": "a54b1278b8963a2113e8fa98809a73620f3ad714d4be5d96f2a0db31063dca7c"
+    },
+    "generatedSupportSources": [
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/block/LegacyBlockPropertyCopies.java",
+            "sha256": "64ce1fc763b616e7784171a9529b3a2a4c2329365b5ab233fda3fabbddae495b",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/block/LegacyLeavesBlock.java",
+            "sha256": "d6c1f3056bfe17c5e89b15e5646ae5cfb305141772778a8b3936cd8429e75a04",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/block/LegacyOnRemove.java",
+            "sha256": "127a7816f5d050f99586a36efca8d45d0b97785040bd0aa0707a5a94cd2e7d86",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyAgeableListModel.java",
+            "sha256": "cef88929cef9d123f2dadda23d5565b0fc99e47b315b2795afa99872fcec1187",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyArrowRenderer.java",
+            "sha256": "a7cd007681638ca6d5382233cbba83e2b4bb20a019f3ccf663d22cc113b47e07",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyEntityBuffers.java",
+            "sha256": "1b00446d344d354644f451f4e4dd4a65dc9e84f86cf3d65b2bcc9e1bc6dc863a",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyEntityModel.java",
+            "sha256": "dec2d4fdfb64b0a447c62e652c20d339ac853a0e97af0e04cd732b074a49111a",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyEntityRenderer.java",
+            "sha256": "5ba86c1009d0fe143f88f14370d2b440132c017dce68ca7459fc112de0e6e49c",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyEyesLayer.java",
+            "sha256": "ee1ead9c7aa10bc8256437a800df526463681277e66618a857c28ac2724bd81c",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyHierarchicalModel.java",
+            "sha256": "54524e3984af967acfe0848bfd9e4b3fe6a48ed404aedfd5b845ea38c9b8073b",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyKeyframeAnimations.java",
+            "sha256": "15b42cb957c6ac09459c727826de65efe72d0fbf718004c6203d6153c4159970",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyListModel.java",
+            "sha256": "59af646ca97d0ed209a5d239d9099c42f633aa37f682f2f3d55af472de51a999",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyLivingEntityRenderer.java",
+            "sha256": "8841b164b74d2f8e69e123feb5908da61ea2b697d91ad7dd46a978f4c9a5ef14",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyLivingState.java",
+            "sha256": "4208fe85201b6920985bc309ff5b87d078ecedccd234e90b873bbfcf8fdfc3c8",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyLivingValues.java",
+            "sha256": "1337f7a8265b520904df01a62bf08dbdb403f91fb351369783053c137522d8be",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyMobRenderer.java",
+            "sha256": "acc87f644adb718a7510513296a3f956cd5d1ed475cd69ec04c401f5e64c481a",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyModel.java",
+            "sha256": "d27a5300d86da33c12d3ddfd548a6161e41b20febc52721fbe17321f0278f41d",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyModelHandle.java",
+            "sha256": "e20b74c56df1e4964fbd141e159848aaeeb72647f582260306dd5ea03751821e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyModelParts.java",
+            "sha256": "c35fc5df667f5ea621a40ccd794ca225784f9b339394df520df079267f3b4e1e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyQuadrupedModel.java",
+            "sha256": "64bc562de80ea06dc4ff7c4db0b72ac23bd3a61203934ba7a2772f3174a9a759",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyRenderLayer.java",
+            "sha256": "26b0f96d263bf0d030267df2c2d97a07661f098d48cd237bcd185263f2837a42",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacyRenderLayerParent.java",
+            "sha256": "cdd510407d24ce0d57a62b941cccbd17c2e3265dcb1c9321f640113c44e456c5",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/entity/LegacySubmissions.java",
+            "sha256": "2dda612fe6be734e244728ff34daa32df8f48b601888af2426af92573633092c",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/gui/LegacyContainerScreen.java",
+            "sha256": "44a0146ccfc90be0456701cb771305e96b1143e813f2984f255cf2cf94b394d5",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/jei/LegacyJeiTooltips.java",
+            "sha256": "bc69d1df65cd2d89021fc77e4d79868a93cc8d8f456a8b57f4f1ae12ba7b08f3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/LegacyGuiTint.java",
+            "sha256": "24d1038b2a8acd4958d97537816951ce7b171ef7dba6c35a42923acb27721ecf",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/LegacyItemVisuals.java",
+            "sha256": "059d371c4807af515f4b773e86bfa4a80f2bb35df8f92219480443036e5b30ca",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/model/LegacyCutoutSprites.java",
+            "sha256": "460ebbe677a58e92babb0ee6e1c3111fed0bebfcda6f464e91b818f682d22245",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/particle/LegacyParticleProvider.java",
+            "sha256": "5335ed82b595747c792f66b4bcbb302edc339217fa1551cb1c6c44e85b4f448b",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/particle/LegacyTextureSheetParticle.java",
+            "sha256": "5a305ccfd080c4f519757bad5300dcee8e01eb3fcec5ccd077fac7cd9d62b99f",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyAtlases.java",
+            "sha256": "b7f917462309a7e6c6827185f6d33dfa035065b67bce483d8f48728b66502d9c",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyBlockEntityRenderer.java",
+            "sha256": "1048218b29d5578fb272f08b6707472e25361b279c88ba2a857b3601e8acc039",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyBlockLayers.java",
+            "sha256": "deb5dc5077fdd187ae4b6d8dc5662aff5c0a09499141e83aa82d275898d745c8",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyClientFluidTypeExtensions.java",
+            "sha256": "2149c7ca7fe303b28970fe2badf31f5ed6bffb7218b6ac14b5ab473d60cdd905",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyClientItemExtensions.java",
+            "sha256": "4735be138436d97fd0dcacdaa5092e4a9230e29c2d888788468bea235217ade3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyEntityBlockModels.java",
+            "sha256": "a09bc75f72942e48feb64f6bf83fc2fda268aa0dd11ee9a016dd01a6e9d69ef9",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyFluidModels.java",
+            "sha256": "c982b577871e259b9c74f8dacd88d1cc8d13ffc9397a72a805d33f95374b24c5",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyFluidType.java",
+            "sha256": "fed1f6f1b4a86c848fbe141d1e23afe5c0b576e96eb80dabf8d40900c8790979",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyItemRenderer.java",
+            "sha256": "23dd8b2608fe4349eab5da6dcd150325b70fd932a733a10a1d14a77ee4ac0867",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyItemRendererModel.java",
+            "sha256": "3eaecd5aaf8136bd20419bd046b106fa7c13875c7a12810293aa7579e9db2472",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyItemStackRenderer.java",
+            "sha256": "20cf3f08772c87ee8548030e8fa08aa11a72b3d36125baf664cc5c60feb16110",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/client/render/LegacyVirtualBlockEntities.java",
+            "sha256": "2704bd48f40e75e7228de4122818f83332b811d9369106ce745822fd7cfdfe69",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/CustomLoaderBuilder.java",
+            "sha256": "8aa4f430b928e4395fdc4e1cfeddfa3cc8b5b204b5217db4eaf496212d511815",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/ElementBuilder.java",
+            "sha256": "9e5bf47b9877b7baf4fd41a01a63777ead798bad669dfa4e62e734effb27bba5",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/ItemLayerModelBuilder.java",
+            "sha256": "5b0a66c05e2df923b15c20319b5d3786fce687d3a086291f1b0c3baa2d067674",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/LegacyCookingRecipes.java",
+            "sha256": "5407c59cf4564adb49dbc19fe443826bdde6e7b1f002267c41f09d97bc52ebbb",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/LegacyDatagenDefaults.java",
+            "sha256": "77bd9281c5a1112fc01b379b169e1c0b5672d2b7a912fd58a7dcacc77acde22d",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/LegacyGeneratedResources.java",
+            "sha256": "94f46f8960ed52cb447db085c67da17fb43bf68f132ba032d4fef982eb590d52",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/LegacyItemModelProvider.java",
+            "sha256": "6569fb0e2be8ab647fefff1b91a087a444aabca06369e11c6a4e74f019ede2d5",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/LegacyItemTagsProvider.java",
+            "sha256": "22122c58fe56872ee148d4117c27a8dbcfe2d9cbf312328edc6b2da59a56f4ff",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/ModelBuilder.java",
+            "sha256": "bfd3b706db986da38f3a75a3864dc50e3206a4d4ccde35d55b70f26a6fc37aab",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/ModelFile.java",
+            "sha256": "29ba580e838bbc99e462b55ea0096cd70ad58f43340d6537b9afcbef82f6aa0a",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/datagen/SeparateTransformsModelBuilder.java",
+            "sha256": "2b3005fdb55c58e7843ebd8459ad787727c59400f25512273249e1cdf99e3eae",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/entity/LegacyAnimationState.java",
+            "sha256": "693d8347287d1d84030f616814f5250ff6eb2f3d45ffe6be2a995aa8dee2ccb2",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/entity/LegacyCulling.java",
+            "sha256": "459a251c1ebdc24997cc243f2cd66b93dd826b6d933ee1f0b2042207383bf030",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/entity/LegacyHandSlots.java",
+            "sha256": "6229027b76915f14eced1fd0d1ee5d5c4d0aaf92267f1b48360d3310be490abd",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/items/LegacyDiggerItem.java",
+            "sha256": "5de2ad8533add11a80f46b567d5de139e6da607aedaaecae9022e05f0208dcf7",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/items/LegacyItemAbilities.java",
+            "sha256": "dbc9f6b2f01976de6a906fa54edba3737cb9153f914ce51431311dd09036e987",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/items/LegacyItemHitFrames.java",
+            "sha256": "2da3d0d941b286546241ca9e2d7a8a55464377f70560879b4a31016f10ef03b6",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/items/LegacyItemParticles.java",
+            "sha256": "12d8f73af83c04ce69b8166d547f9320f842a3670ad129b8096e8e0444fed89f",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/items/LegacyTieredItem.java",
+            "sha256": "f1c08aea47e136e77f4ca38d5e032247711edfc27d551511e864add47da18c4f",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/loot/LegacyAirLootItem.java",
+            "sha256": "48c20a3133a7e5d1be74f43a51e8549d8aa1f8da3f36b0a745c850e985ea1d02",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/mixin/LegacyBlockRemovalMixin.java",
+            "sha256": "db3af9862f56b76f30f26b682394e9a5a0c82349d1c1bc8792345fa45d98cc06",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/mixin/LegacyFluidLayersMixin.java",
+            "sha256": "e3934741a25601fb9b0a38ef792f46824aee6345f9ddfdf27a0ff14b9c88cebe",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/mixin/LegacyItemHitMixin.java",
+            "sha256": "d974a79138f87f02f76e2285e57a18832858eb665ffa3c6c3eb1ee1e73a84ef3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/mixin/LegacyRecipeComponentMapAccess.java",
+            "sha256": "515295c00689a4e8e18f9e0aa5d23f87a0f8356fd561a59ce7a1837856cf1a81",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/mixin/LegacyRecipeComponentMapCopies.java",
+            "sha256": "b60c69ff0356a703a07652d75802d894f409e0ca00d358ce45e770169fd2f7ef",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/mixin/LegacyRecipeStackConstructor.java",
+            "sha256": "0dd967dc6c1b91a4c3265c28bcd2a328a4b6c3dca0d94a0d2cde7f168743e81a",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/mixin/LegacyStateHolderPropertyMixin.java",
+            "sha256": "bd722dbce7cde4ede7fbbfa8340c5b8a96317cf203324f5efa651005e0f6a734",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/models/LegacyPredicateItemModel.java",
+            "sha256": "bebc228e45c5767ee91dce2d381174a088582afc775680090f4cbb75dd7b55fd",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/models/LegacyRegisteredItemModel.java",
+            "sha256": "df46468e77f0e4d2b824ac92914b1b29fbceac429ae8adc1407b7c95db1a5ff0",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/recipes/LegacyClientRecipeLookup.java",
+            "sha256": "b1510cd4dbdfa961b98c0fb474e8f92a48cd7bbd0c0ff865a5880bd7d01068be",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/recipes/LegacyEmptyIngredient.java",
+            "sha256": "f0b5862da00a6984fc38ce15912c59fd87f9e83ad8b2bce9c1bb8b7fa230e1db",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/recipes/LegacyRecipeBindings.java",
+            "sha256": "3602981c430511fb596e1f58883fb3c6990a10a745af3dcaa345c4d417c1d0d3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/recipes/LegacyRecipeLookup.java",
+            "sha256": "fc40a5c200af426056e1613f4ae0110832feadf38182e79a676989e148e30bb4",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/recipes/LegacyRecipeOps.java",
+            "sha256": "664b868ba6ed77d87287507b2571f0125cb668c1a2fd7669efc910f6a8cdf6c1",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/recipes/LegacyRecipeStacks.java",
+            "sha256": "0e8060c32b45b3e6b5edb305a873a319d60f2ef5e5754d0dfcaa35dd122e005f",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/recipes/LegacySpecialRecipe.java",
+            "sha256": "e94e8e2f6cf2d64c880375256b391663578e450f453e7222ff758fd2002dd9d0",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/storage/LegacyValueIO.java",
+            "sha256": "38ab9218c9832ed672a41d81f91aa3b8e620bb4cc4bad1b9318df336c4c3976e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/transfer/LegacyFluidHandler.java",
+            "sha256": "0b661ebb687ad28920614ff1062e78efc4b3f56c2bcb075aa3a30634244d5c0e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/transfer/LegacyFluidTank.java",
+            "sha256": "10bbd210c81c8acff110989f6337188c5eb9b3e9a5c653d88426e0981d9c28b3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/transfer/LegacyItemHandler.java",
+            "sha256": "5a8f03d8bae0469849d7a33aad47743cdb9fbf09c596078b11b861deb8b2538e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/transfer/LegacyItemStackHandler.java",
+            "sha256": "8b3c8f869c802689398714bc9531818fe527dc6428aaf4e77cb2b3b7ca184846",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/worldgen/LegacyRandomPatchConfiguration.java",
+            "sha256": "7691453d3c3b44dc66fd38f684458448cc93c7b947d4d7d9cc487c87edbb281f",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/worldgen/LegacyRandomPatchFeature.java",
+            "sha256": "83d164d7ca34debe0a7e58f8274da0db9d6f4fded2d66b294a0de7489e9ed5cd",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/sakura/v2612/world/LegacyInteractionResults.java",
+            "sha256": "176d027efa024e9c2d5673366fe5dd6f60acbb9b14a4c86d69cf5c8aae1dacfc",
+            "license": "Apache-2.0"
+        }
+    ],
+    "supportLicense": "Apache-2.0",
+    "policy": {
+        "metadataAndPackagingEditsOnly": false,
+        "modLogicHandPatches": false
+    },
+    "carriedDataOutputs": {
+        "root": "src/carried/resources",
+        "rule": "neo2612-optional-integration-carried-output",
+        "reason": "accepted 1.21.1 outputs of data generator statements skipped because they need an optional integration without a NeoForge 26.1.2 build; each keeps its neoforge:mod_loaded condition",
+        "files": [
+            {
+                "path": "data/sakura/recipe/farmer_rice_mortar_from_sakura.json",
+                "sha256": "b2ba75a937ae8a5ce783ce37d8e97ca82fd3ba75ef9bce5037525dfb72905e71",
+                "recipe": "sakura:farmer_rice_mortar_from_sakura",
+                "statement": "src/main/java/cn/mcmod/sakura/data/SakuraRecipeProvider.java:168",
+                "integration": "maven.modrinth:farmers-delight",
+                "acceptedOutput": "src/generated/resources/data/sakura/recipe/farmer_rice_mortar_from_sakura.json",
+                "acceptedSha256": "0a031f4352298689bd5654c5bc8316fac12e3e16d177526c8096695ed2641f07"
+            },
+            {
+                "path": "data/sakura/recipe/canvas_from_sakura.json",
+                "sha256": "e9d7f3f7fbbf6a8b68465ea5c0bc6a79fdd846c0c6d78c4da5c026579a71882c",
+                "recipe": "sakura:canvas_from_sakura",
+                "statement": "src/main/java/cn/mcmod/sakura/data/SakuraRecipeProvider.java:169",
+                "integration": "maven.modrinth:farmers-delight",
+                "acceptedOutput": "src/generated/resources/data/sakura/recipe/canvas_from_sakura.json",
+                "acceptedSha256": "c00fc90b57cf46b119f68bc8b3adf992b24effd1842ee0e6cc3543b3f27e79ef"
+            },
+            {
+                "path": "data/sakura/recipe/farmer_tatami_from_sakura.json",
+                "sha256": "857578da154f5c1487da47f2274dc16b20159872323ecf013d4800645ed7784a",
+                "recipe": "sakura:farmer_tatami_from_sakura",
+                "statement": "src/main/java/cn/mcmod/sakura/data/SakuraRecipeProvider.java:170",
+                "integration": "maven.modrinth:farmers-delight",
+                "acceptedOutput": "src/generated/resources/data/sakura/recipe/farmer_tatami_from_sakura.json",
+                "acceptedSha256": "edaf56a4a3515a1d408e0f877c3178e2da49a4a78361e67399717bb4ce16b86c"
+            },
+            {
+                "path": "data/sakura/recipe/rope_from_sakura.json",
+                "sha256": "e93a2bc0a03b6f7ea2e4a9ea513cad0dd45e4dcdabef77bb60a2eb159b50ef03",
+                "recipe": "sakura:rope_from_sakura",
+                "statement": "src/main/java/cn/mcmod/sakura/data/SakuraRecipeProvider.java:171",
+                "integration": "maven.modrinth:farmers-delight",
+                "acceptedOutput": "src/generated/resources/data/sakura/recipe/rope_from_sakura.json",
+                "acceptedSha256": "660490a3584cd650e4528ee26cf90ff0f56620794313a42e037bf9260f288a8b"
+            },
+            {
+                "path": "data/sakura/recipe/organic_compost_rotten_flesh_from_sakura.json",
+                "sha256": "1ae5fe2120137bc3939229705a2a0bd4a6f0653038a9d564828182685cd8233f",
+                "recipe": "sakura:organic_compost_rotten_flesh_from_sakura",
+                "statement": "src/main/java/cn/mcmod/sakura/data/SakuraRecipeProvider.java:172",
+                "integration": "maven.modrinth:farmers-delight",
+                "acceptedOutput": "src/generated/resources/data/sakura/recipe/organic_compost_rotten_flesh_from_sakura.json",
+                "acceptedSha256": "e72ae8a2b8942f9cd40ea8c0ec45b23bbdb0a8592725c943ab3b594ee33d9d95"
+            },
+            {
+                "path": "data/sakura/recipe/organic_compost_bark_from_sakura.json",
+                "sha256": "57604bb4e0da00f4be08c43d957c7251c29293c3411e96c3153b7c07c91f581f",
+                "recipe": "sakura:organic_compost_bark_from_sakura",
+                "statement": "src/main/java/cn/mcmod/sakura/data/SakuraRecipeProvider.java:173",
+                "integration": "maven.modrinth:farmers-delight",
+                "acceptedOutput": "src/generated/resources/data/sakura/recipe/organic_compost_bark_from_sakura.json",
+                "acceptedSha256": "73da55f5a89fd6bdd8d77fbe30a21066269449bc3ab6bf91af34c5526666aecc"
+            }
+        ]
+    }
+}

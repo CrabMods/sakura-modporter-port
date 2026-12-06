@@ -1,0 +1,10 @@
+{
+  "sprites": [
+    {
+      "cutoff": 26,
+      "source": "sakura:block/sakura_sapling",
+      "sprite": "sakura:modporter_cutout_materials/26/sakura/block/sakura_sapling"
+    }
+  ],
+  "version": 1
+}
