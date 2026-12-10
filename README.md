@@ -1,5 +1,9 @@
 # Sakura ModPorter Port
 
+<!-- modporter-sync:start -->
+Current generated source: [ModPorter v0.5.4](https://github.com/CrabMods/modporter/releases/tag/v0.5.4). See [the refresh record](MODPORTER-SYNC.json) for its source pin and validation digest.
+<!-- modporter-sync:end -->
+
 This repository hosts an unofficial developer baseline for bringing
 [Sakura](https://github.com/0999312/Sakura_mod) from Minecraft Forge 1.20.1 to
 NeoForge 1.21.1. It is intended for research, learning, community review, and

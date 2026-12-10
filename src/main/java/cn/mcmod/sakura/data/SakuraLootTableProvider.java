@@ -7,7 +7,6 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 
 import java.util.List;
 import java.util.Set;
-import java.util.function.Supplier;
 import net.minecraft.core.HolderLookup;
 import java.util.concurrent.CompletableFuture;
 
