@@ -4,6 +4,9 @@
   "fruit": 0.0,
   "grain": 0.0,
   "hunger": 6,
+  "ingredient": {
+    "item": "sakura:sashimi"
+  },
   "protein": 3.0,
   "saturation": 0.6,
   "vegetables": 1.0,

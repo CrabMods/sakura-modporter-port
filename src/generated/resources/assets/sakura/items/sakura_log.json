@@ -1,10 +1,10 @@
 {
-  "model": {
-    "type": "sakura:modporter_legacy_registered_item",
-    "item": "sakura:sakura_log",
     "model": {
-      "type": "minecraft:model",
-      "model": "sakura:item/sakura_log"
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:sakura_log",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/sakura_log"
+        }
     }
-  }
 }

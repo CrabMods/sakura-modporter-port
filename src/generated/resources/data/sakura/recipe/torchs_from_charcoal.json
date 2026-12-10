@@ -1,16 +1,17 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": "#c:rods/wooden",
-    "C": "sakura:bamboo_charcoal"
-  },
-  "pattern": [
-    "C",
-    "#"
-  ],
-  "result": {
-    "count": 4,
-    "id": "minecraft:torch"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "#c:rods/wooden",
+        "C": "sakura:bamboo_charcoal"
+    },
+    "pattern": [
+        "C",
+        "#"
+    ],
+    "result": {
+        "count": 4,
+        "id": "minecraft:torch"
+    },
+    "show_notification": true
 }

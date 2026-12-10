@@ -29,7 +29,6 @@ public class CookingPotRecipe extends AbstractRecipe {
     @SerializedName("result")
     public ItemStack output;
 
-    @Override
     public NonNullList<Ingredient> getIngredients() {
         return this.inputItems;
     }

@@ -1,29 +1,29 @@
 {
-  "type": "sakura:stone_mortar",
-  "experience": 0,
-  "ingredients": [
-    {
-      "tag": "minecraft:leaves"
-    },
-    {
-      "tag": "minecraft:leaves"
-    },
-    {
-      "tag": "minecraft:leaves"
-    },
-    {
-      "tag": "minecraft:leaves"
-    }
-  ],
-  "recipeTime": 200,
-  "results": [
-    {
-      "count": 1,
-      "id": "minecraft:green_dye"
-    },
-    {
-      "count": 1,
-      "id": "minecraft:green_dye"
-    }
-  ]
+    "type": "sakura:stone_mortar",
+    "experience": 0.0,
+    "ingredients": [
+        {
+            "tag": "minecraft:leaves"
+        },
+        {
+            "tag": "minecraft:leaves"
+        },
+        {
+            "tag": "minecraft:leaves"
+        },
+        {
+            "tag": "minecraft:leaves"
+        }
+    ],
+    "recipeTime": 200,
+    "results": [
+        {
+            "id": "minecraft:green_dye",
+            "count": 1
+        },
+        {
+            "id": "minecraft:green_dye",
+            "count": 1
+        }
+    ]
 }

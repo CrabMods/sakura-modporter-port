@@ -4,6 +4,9 @@
   "fruit": 0.0,
   "grain": 0.0,
   "hunger": 2,
+  "ingredient": {
+    "item": "sakura:shrimp"
+  },
   "protein": 2.0,
   "saturation": 0.6,
   "vegetables": 0.0,

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "modporterRelease": "v0.5.4",
+  "release": "https://github.com/CrabMods/modporter/releases/tag/v0.5.4",
+  "producerSha256": "32492b8fc18f2e61c606b8e9b2b19ffd91e5e39655f51da44a3896f78a97441c",
+  "target": "neoforge@26.1.2",
+  "upstream": "https://github.com/0999312/Sakura_mod.git",
+  "upstreamCommit": "0201301e5aa371d7f0816b1d786ca89e99936912",
+  "validationReceiptSha256": "9ecff3c2b28279518ad73c9d904f2a19ba59f0d8921aacaa15470579935f5fe6",
+  "sourcePayloadSha256": "88521666db7dbfdb486f179118c8ff8a76c0b3be65e30b0a1ea9d93c350b1f6e",
+  "previousBranchHead": "ed1ced4385cc28971a92fa4d40f9131a6d0d68fe"
+}

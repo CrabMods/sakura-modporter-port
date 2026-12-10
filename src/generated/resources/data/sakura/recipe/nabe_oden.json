@@ -1,17 +1,17 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "sakura:cooking_pot",
-    "#sakura:fishcake",
-    "#sakura:fishcake",
-    "#sakura:fishcake",
-    "#sakura:fishcake",
-    "#c:eggs",
-    "#c:dashi",
-    "sakura:mirin"
-  ],
-  "result": {
-    "id": "sakura:nabe_oden"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "sakura:cooking_pot",
+        "#sakura:fishcake",
+        "#sakura:fishcake",
+        "#sakura:fishcake",
+        "#sakura:fishcake",
+        "#c:eggs",
+        "#c:dashi",
+        "sakura:mirin"
+    ],
+    "result": {
+        "id": "sakura:nabe_oden"
+    }
 }

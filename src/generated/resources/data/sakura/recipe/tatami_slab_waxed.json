@@ -1,14 +1,15 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
-  "key": {
-    "M": "sakura:tatami_waxed"
-  },
-  "pattern": [
-    "MMM"
-  ],
-  "result": {
-    "count": 6,
-    "id": "sakura:tatami_slab_waxed"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "building",
+    "key": {
+        "M": "sakura:tatami_waxed"
+    },
+    "pattern": [
+        "MMM"
+    ],
+    "result": {
+        "count": 6,
+        "id": "sakura:tatami_slab_waxed"
+    },
+    "show_notification": true
 }

@@ -1,13 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "#sakura:soups",
-    "sakura:rice_cooked",
-    "sakura:obon",
-    "sakura:fish_bake_salt"
-  ],
-  "result": {
-    "id": "sakura:teishoku_fish_salt"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "#sakura:soups",
+        "sakura:rice_cooked",
+        "sakura:obon",
+        "sakura:fish_bake_salt"
+    ],
+    "result": {
+        "id": "sakura:teishoku_fish_salt"
+    }
 }

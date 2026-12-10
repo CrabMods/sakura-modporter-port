@@ -4,6 +4,9 @@
   "fruit": 0.0,
   "grain": 2.0,
   "hunger": 10,
+  "ingredient": {
+    "item": "sakura:cheese_burger"
+  },
   "protein": 4.0,
   "saturation": 0.8,
   "vegetables": 2.0,

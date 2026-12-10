@@ -1,14 +1,15 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": "#c:lumber"
-  },
-  "pattern": [
-    "###"
-  ],
-  "result": {
-    "count": 4,
-    "id": "minecraft:paper"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "#c:lumber"
+    },
+    "pattern": [
+        "###"
+    ],
+    "result": {
+        "count": 4,
+        "id": "minecraft:paper"
+    },
+    "show_notification": true
 }

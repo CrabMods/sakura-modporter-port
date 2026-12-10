@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "sakura:hamburger",
-    "#c:cheese"
-  ],
-  "result": {
-    "id": "sakura:cheese_burger"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "sakura:hamburger",
+        "#c:cheese"
+    ],
+    "result": {
+        "id": "sakura:cheese_burger"
+    }
 }

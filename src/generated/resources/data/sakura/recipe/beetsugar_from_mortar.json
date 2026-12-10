@@ -1,20 +1,20 @@
 {
-  "type": "sakura:stone_mortar",
-  "experience": 0,
-  "ingredients": [
-    {
-      "item": "minecraft:beetroot"
-    }
-  ],
-  "recipeTime": 200,
-  "results": [
-    {
-      "count": 1,
-      "id": "minecraft:sugar"
-    },
-    {
-      "count": 1,
-      "id": "sakura:molasses"
-    }
-  ]
+    "type": "sakura:stone_mortar",
+    "experience": 0.0,
+    "ingredients": [
+        {
+            "item": "minecraft:beetroot"
+        }
+    ],
+    "recipeTime": 200,
+    "results": [
+        {
+            "id": "minecraft:sugar",
+            "count": 1
+        },
+        {
+            "id": "sakura:molasses",
+            "count": 1
+        }
+    ]
 }

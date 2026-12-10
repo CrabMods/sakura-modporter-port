@@ -1,16 +1,17 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "P": "#minecraft:logs",
-    "S": "#c:lumber"
-  },
-  "pattern": [
-    "SSS",
-    "PPP",
-    "SSS"
-  ],
-  "result": {
-    "id": "sakura:fermenter"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "P": "#minecraft:logs",
+        "S": "#c:lumber"
+    },
+    "pattern": [
+        "SSS",
+        "PPP",
+        "SSS"
+    ],
+    "result": {
+        "id": "sakura:fermenter"
+    },
+    "show_notification": true
 }

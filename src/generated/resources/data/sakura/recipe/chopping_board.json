@@ -1,15 +1,16 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": "#c:lumber",
-    "I": "#c:rods/wooden"
-  },
-  "pattern": [
-    "###",
-    "I I"
-  ],
-  "result": {
-    "id": "sakura:chopping_board"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "#c:lumber",
+        "I": "#c:rods/wooden"
+    },
+    "pattern": [
+        "###",
+        "I I"
+    ],
+    "result": {
+        "id": "sakura:chopping_board"
+    },
+    "show_notification": true
 }

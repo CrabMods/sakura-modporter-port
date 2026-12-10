@@ -1,13 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "#sakura:soups",
-    "sakura:rice_cooked",
-    "sakura:obon",
-    "sakura:tamagoyaki"
-  ],
-  "result": {
-    "id": "sakura:teishoku_tamagoyaki"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "#sakura:soups",
+        "sakura:rice_cooked",
+        "sakura:obon",
+        "sakura:tamagoyaki"
+    ],
+    "result": {
+        "id": "sakura:teishoku_tamagoyaki"
+    }
 }

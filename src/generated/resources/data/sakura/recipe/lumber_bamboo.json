@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "building",
-  "ingredients": [
-    "#c:bamboo"
-  ],
-  "result": {
-    "count": 8,
-    "id": "sakura:lumber_bamboo"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "building",
+    "ingredients": [
+        "#c:bamboo"
+    ],
+    "result": {
+        "count": 8,
+        "id": "sakura:lumber_bamboo"
+    }
 }

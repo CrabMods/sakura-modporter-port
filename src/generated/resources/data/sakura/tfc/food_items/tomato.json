@@ -4,6 +4,9 @@
   "fruit": 0.0,
   "grain": 0.0,
   "hunger": 2,
+  "ingredient": {
+    "item": "sakura:tomato"
+  },
   "protein": 0.0,
   "saturation": 0.2,
   "vegetables": 2.0,

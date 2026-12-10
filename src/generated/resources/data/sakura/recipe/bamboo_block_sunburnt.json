@@ -1,16 +1,17 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "sakura",
-  "key": {
-    "#": "sakura:bamboo_sunburnt"
-  },
-  "pattern": [
-    "###",
-    "###",
-    "###"
-  ],
-  "result": {
-    "id": "sakura:bamboo_block_sunburnt"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "group": "sakura",
+    "key": {
+        "#": "sakura:bamboo_sunburnt"
+    },
+    "pattern": [
+        "###",
+        "###",
+        "###"
+    ],
+    "result": {
+        "id": "sakura:bamboo_block_sunburnt"
+    },
+    "show_notification": true
 }

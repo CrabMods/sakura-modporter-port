@@ -35,7 +35,6 @@ public class DistillerRecipe extends AbstractRecipe {
     public FluidStack outputFluid;
 
 
-    @Override
     public NonNullList<Ingredient> getIngredients() {
         return this.inputItems;
     }

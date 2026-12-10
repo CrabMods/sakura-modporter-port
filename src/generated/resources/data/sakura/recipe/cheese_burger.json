@@ -1,13 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "sakura:bun",
-    "sakura:burger",
-    "sakura:tomato_sauce",
-    "#c:cheese"
-  ],
-  "result": {
-    "id": "sakura:cheese_burger"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "sakura:bun",
+        "sakura:burger",
+        "sakura:tomato_sauce",
+        "#c:cheese"
+    ],
+    "result": {
+        "id": "sakura:cheese_burger"
+    }
 }

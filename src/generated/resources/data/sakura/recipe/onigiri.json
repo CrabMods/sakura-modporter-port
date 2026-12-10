@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "sakura:rice_cooked",
-    "minecraft:dried_kelp"
-  ],
-  "result": {
-    "id": "sakura:onigiri"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "sakura:rice_cooked",
+        "minecraft:dried_kelp"
+    ],
+    "result": {
+        "id": "sakura:onigiri"
+    }
 }

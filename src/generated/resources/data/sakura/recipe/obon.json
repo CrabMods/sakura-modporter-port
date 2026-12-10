@@ -1,15 +1,16 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": "sakura:sakuraleaves",
-    "L": "#c:lumber"
-  },
-  "pattern": [
-    "LLL",
-    "L#L"
-  ],
-  "result": {
-    "id": "sakura:obon"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "sakura:sakuraleaves",
+        "L": "#c:lumber"
+    },
+    "pattern": [
+        "LLL",
+        "L#L"
+    ],
+    "result": {
+        "id": "sakura:obon"
+    },
+    "show_notification": true
 }

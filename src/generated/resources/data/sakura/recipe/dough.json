@@ -1,14 +1,14 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "#c:flour/wheat",
-    "#c:flour/wheat",
-    "#c:flour/wheat",
-    "#c:water"
-  ],
-  "result": {
-    "count": 3,
-    "id": "sakura:dough"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "#c:flour/wheat",
+        "#c:flour/wheat",
+        "#c:flour/wheat",
+        "#c:water"
+    ],
+    "result": {
+        "count": 3,
+        "id": "sakura:dough"
+    }
 }

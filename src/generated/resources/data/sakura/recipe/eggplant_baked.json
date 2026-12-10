@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:smelting",
-  "category": "food",
-  "cookingtime": 200,
-  "experience": 0.5,
-  "group": "sakura",
-  "ingredient": "sakura:eggplant",
-  "result": {
-    "id": "sakura:eggplant_baked"
-  }
+    "type": "minecraft:smelting",
+    "category": "food",
+    "cookingtime": 200,
+    "experience": 0.5,
+    "group": "sakura",
+    "ingredient": "sakura:eggplant",
+    "result": {
+        "id": "sakura:eggplant_baked"
+    }
 }

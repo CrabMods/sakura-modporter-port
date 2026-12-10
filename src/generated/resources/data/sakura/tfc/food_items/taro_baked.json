@@ -4,6 +4,9 @@
   "fruit": 2.0,
   "grain": 2.0,
   "hunger": 5,
+  "ingredient": {
+    "item": "sakura:taro_baked"
+  },
   "protein": 0.0,
   "saturation": 0.6,
   "vegetables": 0.0,

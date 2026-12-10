@@ -4,6 +4,9 @@
   "fruit": 0.0,
   "grain": 3.0,
   "hunger": 4,
+  "ingredient": {
+    "item": "sakura:mochi_toasted"
+  },
   "protein": 0.0,
   "saturation": 0.6,
   "vegetables": 0.0,

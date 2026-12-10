@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "sakura:burger",
-    "#c:salad_ingredients/cabbage"
-  ],
-  "result": {
-    "id": "sakura:burger_dish"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "sakura:burger",
+        "#c:salad_ingredients/cabbage"
+    ],
+    "result": {
+        "id": "sakura:burger_dish"
+    }
 }

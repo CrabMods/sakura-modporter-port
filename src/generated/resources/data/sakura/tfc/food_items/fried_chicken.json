@@ -4,6 +4,9 @@
   "fruit": 0.0,
   "grain": 1.0,
   "hunger": 6,
+  "ingredient": {
+    "item": "sakura:fried_chicken"
+  },
   "protein": 4.0,
   "saturation": 0.6,
   "vegetables": 0.0,

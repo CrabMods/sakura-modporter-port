@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/slab_top",
+  "parent": "mysterious_mountain_lib:block/facing_slab_top",
   "textures": {
     "bottom": "sakura:block/tatami",
     "side": "sakura:block/tatami",

@@ -4,6 +4,9 @@
   "fruit": 0.0,
   "grain": 1.0,
   "hunger": 5,
+  "ingredient": {
+    "item": "sakura:tempura"
+  },
   "protein": 2.0,
   "saturation": 0.6,
   "vegetables": 0.0,

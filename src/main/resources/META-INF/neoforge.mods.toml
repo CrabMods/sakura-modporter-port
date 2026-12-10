@@ -6,7 +6,7 @@ version="${mod_version}"
 displayName="Sakura Mod" 
 displayURL="https://www.curseforge.com/minecraft/mc-mods/sakura" 
 logoFile="logo.png"
-credits="MCMOD Modding Group, MMF-Group"
+credits="MCMOD Modding Group, MMF-Group; Ported with ModPorter: https://github.com/CrabMods/modporter"
 authors="Syameimaru Zheng, Bagu_chan"
 description='''
 A mod that mix Bamboo, WA and MapleTree.

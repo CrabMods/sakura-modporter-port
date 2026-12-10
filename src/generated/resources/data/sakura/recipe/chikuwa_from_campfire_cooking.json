@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:campfire_cooking",
-  "category": "food",
-  "cookingtime": 600,
-  "experience": 0.5,
-  "group": "sakura",
-  "ingredient": "sakura:chikuwa_raw",
-  "result": {
-    "id": "sakura:chikuwa"
-  }
+    "type": "minecraft:campfire_cooking",
+    "category": "food",
+    "cookingtime": 600,
+    "experience": 0.5,
+    "group": "sakura",
+    "ingredient": "sakura:chikuwa_raw",
+    "result": {
+        "id": "sakura:chikuwa"
+    }
 }

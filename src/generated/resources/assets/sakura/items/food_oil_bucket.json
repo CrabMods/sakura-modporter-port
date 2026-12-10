@@ -1,10 +1,10 @@
 {
-  "model": {
-    "type": "sakura:modporter_legacy_registered_item",
-    "item": "sakura:food_oil_bucket",
     "model": {
-      "type": "minecraft:model",
-      "model": "sakura:item/food_oil_bucket"
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:food_oil_bucket",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/food_oil_bucket"
+        }
     }
-  }
 }

@@ -1,16 +1,17 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": "#c:cobblestones",
-    "L": "#c:lumber"
-  },
-  "pattern": [
-    "L  ",
-    "###",
-    "###"
-  ],
-  "result": {
-    "id": "sakura:stone_mortar"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "#c:cobblestones",
+        "L": "#c:lumber"
+    },
+    "pattern": [
+        "L  ",
+        "###",
+        "###"
+    ],
+    "result": {
+        "id": "sakura:stone_mortar"
+    },
+    "show_notification": true
 }

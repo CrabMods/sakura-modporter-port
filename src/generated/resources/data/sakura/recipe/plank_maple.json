@@ -1,14 +1,15 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
-  "key": {
-    "#": "#c:lumber/maple"
-  },
-  "pattern": [
-    "##",
-    "##"
-  ],
-  "result": {
-    "id": "sakura:plank_maple"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "building",
+    "key": {
+        "#": "#c:lumber/maple"
+    },
+    "pattern": [
+        "##",
+        "##"
+    ],
+    "result": {
+        "id": "sakura:plank_maple"
+    },
+    "show_notification": true
 }

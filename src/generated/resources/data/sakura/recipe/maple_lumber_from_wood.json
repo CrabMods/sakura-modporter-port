@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "building",
-  "ingredients": [
-    "sakura:maple_wood"
-  ],
-  "result": {
-    "count": 8,
-    "id": "sakura:lumber_maple"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "building",
+    "ingredients": [
+        "sakura:maple_wood"
+    ],
+    "result": {
+        "count": 8,
+        "id": "sakura:lumber_maple"
+    }
 }

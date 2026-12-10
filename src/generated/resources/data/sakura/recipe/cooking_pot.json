@@ -1,15 +1,16 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": "#c:ingots/iron",
-    "L": "#c:lumber"
-  },
-  "pattern": [
-    "#L#",
-    "###"
-  ],
-  "result": {
-    "id": "sakura:cooking_pot"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "#c:ingots/iron",
+        "L": "#c:lumber"
+    },
+    "pattern": [
+        "#L#",
+        "###"
+    ],
+    "result": {
+        "id": "sakura:cooking_pot"
+    },
+    "show_notification": true
 }

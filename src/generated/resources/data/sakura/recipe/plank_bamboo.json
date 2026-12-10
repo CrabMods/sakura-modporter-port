@@ -1,14 +1,15 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
-  "key": {
-    "#": "#c:lumber/bamboo"
-  },
-  "pattern": [
-    "##",
-    "##"
-  ],
-  "result": {
-    "id": "sakura:plank_bamboo"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "building",
+    "key": {
+        "#": "#c:lumber/bamboo"
+    },
+    "pattern": [
+        "##",
+        "##"
+    ],
+    "result": {
+        "id": "sakura:plank_bamboo"
+    },
+    "show_notification": true
 }

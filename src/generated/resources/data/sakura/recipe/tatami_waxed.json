@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "sakura:tatami",
-    "minecraft:honeycomb"
-  ],
-  "result": {
-    "id": "sakura:tatami_waxed"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "sakura:tatami",
+        "minecraft:honeycomb"
+    ],
+    "result": {
+        "id": "sakura:tatami_waxed"
+    }
 }

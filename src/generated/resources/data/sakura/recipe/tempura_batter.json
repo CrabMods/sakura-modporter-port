@@ -1,15 +1,15 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "category": "misc",
-  "ingredients": [
-    "#c:flour",
-    "#c:salt",
-    "#c:eggs",
-    "#c:eggs",
-    "#c:water"
-  ],
-  "result": {
-    "count": 8,
-    "id": "sakura:tempura_batter"
-  }
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+        "#c:flour",
+        "#c:salt",
+        "#c:eggs",
+        "#c:eggs",
+        "#c:water"
+    ],
+    "result": {
+        "count": 8,
+        "id": "sakura:tempura_batter"
+    }
 }

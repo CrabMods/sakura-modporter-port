@@ -1,10 +1,10 @@
 {
-  "model": {
-    "type": "sakura:modporter_legacy_registered_item",
-    "item": "sakura:distiller",
     "model": {
-      "type": "minecraft:model",
-      "model": "sakura:item/distiller"
+        "type": "sakura:modporter_legacy_registered_item",
+        "item": "sakura:distiller",
+        "model": {
+            "type": "minecraft:model",
+            "model": "sakura:item/distiller"
+        }
     }
-  }
 }

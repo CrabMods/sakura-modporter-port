@@ -1,20 +1,20 @@
 {
-  "type": "sakura:stone_mortar",
-  "experience": 0,
-  "ingredients": [
-    {
-      "item": "minecraft:sugar_cane"
-    }
-  ],
-  "recipeTime": 200,
-  "results": [
-    {
-      "count": 3,
-      "id": "minecraft:sugar"
-    },
-    {
-      "count": 1,
-      "id": "sakura:molasses"
-    }
-  ]
+    "type": "sakura:stone_mortar",
+    "experience": 0.0,
+    "ingredients": [
+        {
+            "item": "minecraft:sugar_cane"
+        }
+    ],
+    "recipeTime": 200,
+    "results": [
+        {
+            "id": "minecraft:sugar",
+            "count": 3
+        },
+        {
+            "id": "sakura:molasses",
+            "count": 1
+        }
+    ]
 }

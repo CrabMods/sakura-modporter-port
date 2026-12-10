@@ -26,7 +26,6 @@ public class StoneMortarRecipe extends AbstractRecipe {
     @SerializedName("results")
     public NonNullList<ItemStack> output;
 
-    @Override
     public NonNullList<Ingredient> getIngredients() {
         return this.inputItems;
     }

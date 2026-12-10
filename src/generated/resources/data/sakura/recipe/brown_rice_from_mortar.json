@@ -1,29 +1,29 @@
 {
-  "type": "sakura:stone_mortar",
-  "experience": 0,
-  "ingredients": [
-    {
-      "tag": "c:seeds/rice"
-    },
-    {
-      "tag": "c:seeds/rice"
-    },
-    {
-      "tag": "c:seeds/rice"
-    },
-    {
-      "tag": "c:seeds/rice"
-    }
-  ],
-  "recipeTime": 200,
-  "results": [
-    {
-      "count": 1,
-      "id": "sakura:brown_rice"
-    },
-    {
-      "count": 1,
-      "id": "sakura:brown_rice"
-    }
-  ]
+    "type": "sakura:stone_mortar",
+    "experience": 0.0,
+    "ingredients": [
+        {
+            "tag": "c:seeds/rice"
+        },
+        {
+            "tag": "c:seeds/rice"
+        },
+        {
+            "tag": "c:seeds/rice"
+        },
+        {
+            "tag": "c:seeds/rice"
+        }
+    ],
+    "recipeTime": 200,
+    "results": [
+        {
+            "id": "sakura:brown_rice",
+            "count": 1
+        },
+        {
+            "id": "sakura:brown_rice",
+            "count": 1
+        }
+    ]
 }

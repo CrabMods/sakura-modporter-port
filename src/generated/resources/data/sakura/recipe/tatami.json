@@ -1,17 +1,18 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "#": "#c:lumber",
-    "L": "#c:straw"
-  },
-  "pattern": [
-    "LLL",
-    "L#L",
-    "LLL"
-  ],
-  "result": {
-    "count": 6,
-    "id": "sakura:tatami"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "#c:lumber",
+        "L": "#c:straw"
+    },
+    "pattern": [
+        "LLL",
+        "L#L",
+        "LLL"
+    ],
+    "result": {
+        "count": 6,
+        "id": "sakura:tatami"
+    },
+    "show_notification": true
 }

@@ -1,17 +1,18 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "key": {
-    "I": "#c:ingots/iron",
-    "P": "#minecraft:logs",
-    "S": "#c:lumber"
-  },
-  "pattern": [
-    "ISI",
-    "PPP",
-    "III"
-  ],
-  "result": {
-    "id": "sakura:distiller"
-  }
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "I": "#c:ingots/iron",
+        "P": "#minecraft:logs",
+        "S": "#c:lumber"
+    },
+    "pattern": [
+        "ISI",
+        "PPP",
+        "III"
+    ],
+    "result": {
+        "id": "sakura:distiller"
+    },
+    "show_notification": true
 }

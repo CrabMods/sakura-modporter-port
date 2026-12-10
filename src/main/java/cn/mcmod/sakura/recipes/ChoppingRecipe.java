@@ -35,7 +35,6 @@ public class ChoppingRecipe extends AbstractRecipe {
     @SerializedName("byproducts")
     public NonNullList<ChanceResult> extraOutput;
 
-    @Override
     public NonNullList<Ingredient> getIngredients() {
         return NonNullList.of(com.modporter.generated.sakura.v2612.recipes.LegacyEmptyIngredient.EMPTY, this.input);
     }
