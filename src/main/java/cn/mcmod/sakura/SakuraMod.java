@@ -78,6 +78,9 @@ public class SakuraMod {
             modEventBus.addListener(cn.mcmod.sakura.client.layers.LayerRegistry::registerLayers);
         }
         if (net.neoforged.fml.loading.FMLLoader.getDist() == net.neoforged.api.distmarker.Dist.CLIENT) {
+            modEventBus.addListener(cn.mcmod.sakura.client.gui.ScreensRegistry::screenRegistry);
+        }
+        if (net.neoforged.fml.loading.FMLLoader.getDist() == net.neoforged.api.distmarker.Dist.CLIENT) {
             modEventBus.addListener(cn.mcmod.sakura.client.ClientEvents::onParticleFactoryRegistration);
         }
         if (net.neoforged.fml.loading.FMLLoader.getDist() == net.neoforged.api.distmarker.Dist.CLIENT) {
