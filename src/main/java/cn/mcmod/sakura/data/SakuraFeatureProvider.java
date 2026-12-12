@@ -14,7 +14,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
-import net.minecraft.core.HolderLookup;
 
 public class SakuraFeatureProvider extends DatapackBuiltinEntriesProvider {
 
